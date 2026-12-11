@@ -112,12 +112,15 @@ a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .sh{margin:46px 0 0;text-align:center}
 .sh h2{margin:0;font:900 30px/1 Rubik;text-transform:uppercase;color:#fff;-webkit-text-stroke:2.5px var(--ink);paint-order:stroke fill;text-shadow:3px 3px 0 var(--ink)}
 .sh p{margin:6px 0 0;font-size:24px;line-height:1;color:#fff;-webkit-text-stroke:1px var(--ink);paint-order:stroke fill}
-.pols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:26px auto 0;width:min(920px,calc(100vw - 36px));position:relative;left:50%;transform:translateX(-50%)}
-.pols.rv{transform:translate(-50%,26px)}.pols.rv.on{transform:translateX(-50%)}
-@media(max-width:700px){.pols{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:6px 18px 18px;width:100vw}.pol{flex:0 0 72%;scroll-snap-align:center}}
-.pol{position:relative;background:#fff;padding:8px 8px 0;border-radius:12px;text-decoration:none;color:var(--ink);transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
-.pol:nth-child(2){margin-top:18px}
-.pol:hover{transform:translateY(-8px);box-shadow:8px 12px 0 var(--ink);z-index:2}
+.pols{position:relative;left:50%;width:100vw;margin:26px 0 0 -50vw;overflow:hidden;padding:14px 0 22px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.pols.rv,.pols.rv.on{transform:none}
+.track{display:flex;gap:22px;width:max-content;animation:slide 36s linear infinite}
+.pols:hover .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(calc(-50% - 11px))}}
+.pol{position:relative;flex:none;width:230px;background:#fff;padding:8px 8px 0;border-radius:12px;color:var(--ink);font:inherit;cursor:pointer;border:3px solid #111;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.pol:nth-child(even){margin-top:16px}
+.pol:hover{transform:translateY(-8px);box-shadow:8px 12px 0 var(--ink)}
+@media(max-width:700px){.pol{width:180px}.track{gap:16px;animation-duration:30s}@keyframes slide{to{transform:translateX(calc(-50% - 8px))}}}
 .pol img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border:2px solid var(--ink);border-radius:7px}
 .pol span{display:block;text-align:center;font-size:24px;padding:6px 0 8px}
 .zoom{position:fixed;inset:0;z-index:30;background:rgba(17,17,17,.82);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;backdrop-filter:blur(6px)}
@@ -127,11 +130,7 @@ a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .zoom button{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:3px solid var(--ink);background:#fff;font:900 22px Rubik;cursor:pointer}
 </style>
 <section class="sh rv"><h2>Ishlarimiz</h2><p class="hand">bosib kattalashtiring</p></section>
-<div class="pols rv">
-<button class="pol b" data-src="assets/works/oydin.jpg" style="border:3px solid #111;font:inherit;cursor:pointer"><img src="assets/works/oydin.jpg" alt="OYDIN krem kartochkasi" loading="lazy"><span class="hand">kosmetika</span></button>
-<button class="pol b" data-src="assets/works/sahro.jpg" style="border:3px solid #111;font:inherit;cursor:pointer"><img src="assets/works/sahro.jpg" alt="SAHRO xudi kartochkasi" loading="lazy"><span class="hand">kiyim</span></button>
-<button class="pol b" data-src="assets/works/ovoz.jpg" style="border:3px solid #111;font:inherit;cursor:pointer"><img src="assets/works/ovoz.jpg" alt="OVOZ quloqchin kartochkasi" loading="lazy"><span class="hand">texnika</span></button>
-</div>
+<div class="pols rv"><div class="track"><button class="pol b" data-src="assets/works/oydin.jpg"><img src="assets/works/oydin.jpg" alt="OYDIN krem kartochkasi" loading="lazy"><span class="hand">kosmetika</span></button><button class="pol b" data-src="assets/works/sahro.jpg"><img src="assets/works/sahro.jpg" alt="SAHRO xudi kartochkasi" loading="lazy"><span class="hand">kiyim</span></button><button class="pol b" data-src="assets/works/ovoz.jpg"><img src="assets/works/ovoz.jpg" alt="OVOZ quloqchin kartochkasi" loading="lazy"><span class="hand">texnika</span></button><button class="pol b" data-src="assets/works/oydin.jpg" aria-hidden="true" tabindex="-1"><img src="assets/works/oydin.jpg" alt="" loading="lazy"><span class="hand">kosmetika</span></button><button class="pol b" data-src="assets/works/sahro.jpg" aria-hidden="true" tabindex="-1"><img src="assets/works/sahro.jpg" alt="" loading="lazy"><span class="hand">kiyim</span></button><button class="pol b" data-src="assets/works/ovoz.jpg" aria-hidden="true" tabindex="-1"><img src="assets/works/ovoz.jpg" alt="" loading="lazy"><span class="hand">texnika</span></button><button class="pol b" data-src="assets/works/oydin.jpg" aria-hidden="true" tabindex="-1"><img src="assets/works/oydin.jpg" alt="" loading="lazy"><span class="hand">kosmetika</span></button><button class="pol b" data-src="assets/works/sahro.jpg" aria-hidden="true" tabindex="-1"><img src="assets/works/sahro.jpg" alt="" loading="lazy"><span class="hand">kiyim</span></button><button class="pol b" data-src="assets/works/ovoz.jpg" aria-hidden="true" tabindex="-1"><img src="assets/works/ovoz.jpg" alt="" loading="lazy"><span class="hand">texnika</span></button><button class="pol b" data-src="assets/works/oydin.jpg" aria-hidden="true" tabindex="-1"><img src="assets/works/oydin.jpg" alt="" loading="lazy"><span class="hand">kosmetika</span></button><button class="pol b" data-src="assets/works/sahro.jpg" aria-hidden="true" tabindex="-1"><img src="assets/works/sahro.jpg" alt="" loading="lazy"><span class="hand">kiyim</span></button><button class="pol b" data-src="assets/works/ovoz.jpg" aria-hidden="true" tabindex="-1"><img src="assets/works/ovoz.jpg" alt="" loading="lazy"><span class="hand">texnika</span></button></div></div>
 <div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Kattalashtirilgan ish"><img id="zimg" src="" alt=""><button id="zx" aria-label="Yopish">✕</button></div>
 
 <style>
@@ -159,7 +158,7 @@ a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .ai{margin-top:44px}
 .foot{text-align:center;margin-top:34px;font-size:22px}
 </style>
-<a class="ln b ai rv" href="https://instagram.com/zelmar_ai" style="background:#fff"><img src="assets/instagram.png" alt=""><span class="t">Zelmar AI<small>asosiy kanalimiz · 39.7K obunachi</small></span><span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
+<a class="ln b ai rv" href="https://instagram.com/zelmar_ai" style="background:#fff"><img src="assets/instagram.png" alt=""><span class="t">Zelmar AI<small>asosiy kanalimiz · 42K obunachi</small></span><span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
 <p class="foot hand">kartochkangiz sotsin!</p>
 </main>
 
