@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zelmar Studio — Uzum va Yandex Market uchun kartochkalar</title>
+<meta name="claude:search" content="Zelmar Studio: a playful sticker-book style link page on a yellow dotted background for a marketplace design studio. Big outlined title, star-burst badges, a running ticker, Telegram and Instagram buttons, taped polaroid works and sticker price cards. Link-in-bio page, creator landing page.">
+<meta name="description" content="Uzum va Yandex Market uchun sotadigan infografika va 3D mahsulot videolari.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800;900&family=Caveat+Brush&display=swap">
+<style>
+/* VOICE: a studio's sticker-book — loud, happy, made by hand (same family as zelmar.netlify.app)
+   IDEA: the page is a seller's notice board covered in stickers
+   PICTURE: taped polaroid works, star-burst badges, running ticker
+   COLOUR and TYPE: wheat #ffd84d, tomato #ff5a36, mint #3ddc97, pink #ff8fc7, sky #7cc8ff, ink #111; Rubik 900 + Caveat Brush
+   LAYOUT: single column 440px, everything outlined in 3px black with hard offset shadows */
+:root{color-scheme:light;--y:#ffd84d;--r:#ff5a36;--m:#3ddc97;--p:#ff8fc7;--s:#7cc8ff;--ink:#111}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{background:#ffd84d;color:var(--ink);font:500 15px/1.45 Rubik,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.dots{position:fixed;inset:-22px;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(17,17,17,.14) 1.5px,transparent 1.8px);background-size:22px 22px;animation:pan 9s linear infinite}
+@keyframes pan{to{transform:translate3d(22px,22px,0)}}
+.glow{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
+.glow i{position:absolute}
+.glow i:nth-child(1){width:90vmax;height:70vmax;left:-35vmax;top:-25vmax;background:radial-gradient(closest-side,rgba(255,255,255,.55),transparent);animation:d1 16s ease-in-out infinite alternate}
+.glow i:nth-child(2){width:80vmax;height:65vmax;right:-35vmax;bottom:-25vmax;background:radial-gradient(closest-side,rgba(255,140,60,.32),transparent);animation:d2 19s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate3d(30vmax,15vmax,0)}}@keyframes d2{to{transform:translate3d(-30vmax,-20vmax,0)}}
+main{max-width:440px;margin:0 auto;padding:28px 18px 34px;position:relative}
+.b{border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.hand{font-family:"Caveat Brush",cursive}
+.burst{position:absolute;display:grid;place-items:center;text-align:center;animation:wob 3s ease-in-out infinite}
+.burst svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(3px 3px 0 var(--ink))}
+.burst span{position:relative;font:900 15px/1 Rubik;color:#fff}
+.burst small{display:block;font:800 10px/1.1 Rubik;margin-top:2px}
+@keyframes wob{50%{transform:rotate(var(--r,0deg)) scale(1.07)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.on{opacity:1;transform:none}
+.head>*{animation:pop .9s cubic-bezier(.2,.9,.25,1.2) both}
+.head>*:nth-child(2){animation-delay:.08s}.head>*:nth-child(3){animation-delay:.16s}.head>*:nth-child(4){animation-delay:.24s}.head>*:nth-child(5){animation-delay:.32s}.head>*:nth-child(6){animation-delay:.4s}
+@keyframes pop{from{opacity:0;translate:0 18px;scale:.96}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"><i></i><i></i></div>
+<div class="dots" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="star" d="M50 0 61 18 81 10 80 31 100 38 86 54 97 72 76 75 72 96 54 87 40 100 33 80 12 82 17 62 0 50 17 38 12 18 33 20 40 0z"/></defs></svg>
+<main>
+
+<style>
+.head{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center}
+.avw{position:relative;width:142px;height:142px;display:grid;place-items:center}
+.ring{position:absolute;inset:0;border-radius:50%;border:2px dashed rgba(17,17,17,.55);animation:spin 30s linear infinite}
+.av{width:122px;height:122px;border-radius:50%;background:#111;display:grid;place-items:center;overflow:hidden}
+.hi{position:absolute;top:-4px;left:calc(50% + 56px);padding:6px 12px 7px;background:#fff;border-radius:16px 16px 16px 4px;font-size:22px;line-height:1;transform:rotate(8deg);white-space:nowrap}
+h1{margin:16px 0 0;font:900 46px/.92 Rubik;letter-spacing:-1.5px;text-transform:uppercase;color:#fff;-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--ink)}
+.lead{margin:14px auto 0;max-width:32ch;font-weight:700;font-size:16px;background:#fff;padding:9px 16px;border-radius:14px;transform:rotate(-1deg)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin-top:14px}
+.chips span{display:inline-block;padding:5px 11px;border-radius:99px;font-weight:800;font-size:13px;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.chips span:nth-child(1){background:var(--m);transform:rotate(-4deg)}
+.chips span:nth-child(2){background:#fff;transform:rotate(3deg)}
+.chips span:nth-child(3){background:var(--p);transform:rotate(-2deg)}
+</style>
+<header class="head">
+<div class="burst" style="top:8px;left:calc(50% - 168px);width:90px;height:90px;--r:-14deg;transform:rotate(-14deg)"><svg viewBox="0 0 100 100"><use href="#star" fill="#ff5a36" stroke="#111" stroke-width="3"/></svg><span>55K<small>so'mdan</small></span></div>
+<div class="avw"><div class="ring"></div><div class="av b">
+<svg width="76" height="76" viewBox="0 0 96 96" role="img" aria-label="Zelmar Studio logotipi"><defs><linearGradient id="a1" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#F9A8D4"/><stop offset="1" stop-color="#BE185D"/></linearGradient><linearGradient id="a2" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#C4B5FD"/><stop offset="1" stop-color="#6D28D9"/></linearGradient><linearGradient id="a3" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#A5F3FC"/><stop offset="1" stop-color="#0891B2"/></linearGradient></defs><rect x="16" y="14" width="44" height="60" rx="11" fill="url(#a1)" transform="rotate(-11 38 44)"/><rect x="24" y="18" width="44" height="60" rx="11" fill="url(#a2)"/><rect x="34" y="24" width="44" height="60" rx="11" fill="url(#a3)"/><polygon points="45,41 67,41 67,46.5 52.5,61.5 67,61.5 67,67 45,67 45,61.5 59.5,46.5 45,46.5" fill="#111"/></svg>
+</div></div>
+<div class="hi b hand">yangi!</div>
+<h1>Zelmar<br>Studio</h1>
+<p class="lead b">Uzum va Yandex Market uchun sotadigan kartochkalar</p>
+<div class="chips"><span>Infografika</span><span>3D video</span><span>Reels</span></div>
+</header>
+
+<style>
+.tick{margin:26px -18px 0;background:var(--ink);color:var(--y);overflow:hidden;transform:rotate(-2deg);border-block:3px solid var(--ink)}
+.tick div{display:flex;align-items:center;width:max-content;padding:10px 0;font:900 18px/1 Rubik;text-transform:uppercase;animation:mq 24s linear infinite}
+.tick span{display:flex;align-items:center;gap:10px;padding:0 16px;white-space:nowrap}
+.tick .lg{width:36px;height:36px;border-radius:10px;background:#fff;padding:3px;object-fit:contain;border:2px solid var(--y);flex:none}
+.tick i{display:flex;align-items:center}
+.tick i{font-style:normal;color:var(--r)}
+@keyframes mq{to{transform:translateX(-33.3333%)}}
+</style>
+<div class="tick" aria-label="Uzum Market, Yandex Market, Wildberries, OLX va Dona uchun"><div aria-hidden="true"><span><img class="lg" src="assets/mp/uzum.png" alt="">Uzum Market</span><i>✦</i><span><img class="lg" src="assets/mp/yandex.png" alt="">Yandex Market</span><i>✦</i><span><img class="lg" src="assets/mp/wb.png" alt="">Wildberries</span><i>✦</i><span><img class="lg" src="assets/mp/olx.png" alt="">OLX</span><i>✦</i><span><img class="lg" src="assets/mp/dona.png" alt="">Dona</span><i>✦</i><span><img class="lg" src="assets/mp/uzum.png" alt="">Uzum Market</span><i>✦</i><span><img class="lg" src="assets/mp/yandex.png" alt="">Yandex Market</span><i>✦</i><span><img class="lg" src="assets/mp/wb.png" alt="">Wildberries</span><i>✦</i><span><img class="lg" src="assets/mp/olx.png" alt="">OLX</span><i>✦</i><span><img class="lg" src="assets/mp/dona.png" alt="">Dona</span><i>✦</i><span><img class="lg" src="assets/mp/uzum.png" alt="">Uzum Market</span><i>✦</i><span><img class="lg" src="assets/mp/yandex.png" alt="">Yandex Market</span><i>✦</i><span><img class="lg" src="assets/mp/wb.png" alt="">Wildberries</span><i>✦</i><span><img class="lg" src="assets/mp/olx.png" alt="">OLX</span><i>✦</i><span><img class="lg" src="assets/mp/dona.png" alt="">Dona</span><i>✦</i></div></div>
+
+<style>
+.cta{position:relative;display:block;margin-top:32px;padding:18px 44px 18px 86px;border-radius:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s cubic-bezier(.2,.8,.2,1)}
+.cta .pl{position:absolute;left:16px;top:50%;margin-top:-28px;width:56px;height:56px;border-radius:50%;background:var(--r);display:grid;place-items:center;border:3px solid var(--ink)}
+.cta b{display:block;font:900 21px/1.05 Rubik;text-transform:uppercase;letter-spacing:-.3px}
+.cta small{display:block;font-weight:700;font-size:14px;margin-top:5px}
+.ln{display:flex;align-items:center;gap:14px;margin-top:16px;padding:12px 14px;border-radius:20px;background:#fff;color:var(--ink);text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s cubic-bezier(.2,.8,.2,1)}
+.ln img{width:44px;height:44px;border-radius:12px;flex:none;display:block}
+.ln .t{flex:1;font:800 17px/1.15 Rubik}
+.ln .t small{display:block;font:600 13px/1.3 Rubik;margin-top:2px;opacity:.75}
+.go{flex:none;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center}
+.cta:active,.ln:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink);transition-duration:.1s}
+@media(hover:hover){.cta:hover,.ln:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+<a class="cta b" href="https://t.me/zelmar_ai">
+<span class="pl"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h4"/></svg></span>
+<b>Kartochka buyurtma qilish!</b><small>Mahsulot havolasini yuboring — qolganini biz qilamiz</small>
+<div class="burst" style="right:-14px;top:-26px;width:80px;height:80px;--r:12deg;transform:rotate(12deg)"><svg viewBox="0 0 100 100"><use href="#star" fill="#3ddc97" stroke="#111" stroke-width="3"/></svg><span style="font-size:13px">TEZ<small>javob</small></span></div>
+</a>
+<a class="ln b" href="https://t.me/zelmar_ai"><img src="assets/telegram.png" alt=""><span class="t">Telegram<small>@zelmar_ai — buyurtma va savollar</small></span><span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
+<a class="ln b" href="https://instagram.com/zelmar.studio" style="background:var(--p)"><img src="assets/instagram.png" alt=""><span class="t">Instagram<small>@zelmar.studio — yangi ishlar</small></span><span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
+
+<style>
+.sh{margin:46px 0 0;text-align:center}
+.sh h2{margin:0;font:900 30px/1 Rubik;text-transform:uppercase;color:#fff;-webkit-text-stroke:2.5px var(--ink);paint-order:stroke fill;text-shadow:3px 3px 0 var(--ink)}
+.sh p{margin:6px 0 0;font-size:24px;line-height:1;color:#fff;-webkit-text-stroke:1px var(--ink);paint-order:stroke fill}
+.pols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:26px auto 0;width:min(920px,calc(100vw - 36px));position:relative;left:50%;transform:translateX(-50%)}
+.pols.rv{transform:translate(-50%,26px)}.pols.rv.on{transform:translateX(-50%)}
+@media(max-width:700px){.pols{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:6px 18px 18px;width:100vw}.pol{flex:0 0 72%;scroll-snap-align:center}}
+.pol{position:relative;background:#fff;padding:8px 8px 0;border-radius:12px;text-decoration:none;color:var(--ink);transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.pol:nth-child(2){margin-top:18px}
+.pol:hover{transform:translateY(-8px);box-shadow:8px 12px 0 var(--ink);z-index:2}
+.pol img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border:2px solid var(--ink);border-radius:7px}
+.pol span{display:block;text-align:center;font-size:24px;padding:6px 0 8px}
+.zoom{position:fixed;inset:0;z-index:30;background:rgba(17,17,17,.82);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;backdrop-filter:blur(6px)}
+.zoom.on{opacity:1;visibility:visible}
+.zoom img{transform:scale(.92);transition:transform .45s cubic-bezier(.2,.9,.25,1.1)}.zoom.on img{transform:none}
+.zoom img{max-width:min(440px,100%);max-height:88vh;border:3px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 #000}
+.zoom button{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:3px solid var(--ink);background:#fff;font:900 22px Rubik;cursor:pointer}
+</style>
+<section class="sh rv"><h2>Ishlarimiz</h2><p class="hand">bosib kattalashtiring</p></section>
+<div class="pols rv">
+<button class="pol b" data-src="assets/works/oydin.jpg" style="border:3px solid #111;font:inherit;cursor:pointer"><img src="assets/works/oydin.jpg" alt="OYDIN krem kartochkasi" loading="lazy"><span class="hand">kosmetika</span></button>
+<button class="pol b" data-src="assets/works/sahro.jpg" style="border:3px solid #111;font:inherit;cursor:pointer"><img src="assets/works/sahro.jpg" alt="SAHRO xudi kartochkasi" loading="lazy"><span class="hand">kiyim</span></button>
+<button class="pol b" data-src="assets/works/ovoz.jpg" style="border:3px solid #111;font:inherit;cursor:pointer"><img src="assets/works/ovoz.jpg" alt="OVOZ quloqchin kartochkasi" loading="lazy"><span class="hand">texnika</span></button>
+</div>
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Kattalashtirilgan ish"><img id="zimg" src="" alt=""><button id="zx" aria-label="Yopish">✕</button></div>
+
+<style>
+.pc{position:relative;display:flex;align-items:center;gap:14px;margin-top:18px;padding:20px 20px;border-radius:22px;background:#fff}
+.pc .nm{flex:1}
+.pc .nm b{display:block;font:900 20px/1 Rubik;text-transform:uppercase}
+.pc .nm small{display:block;font-weight:600;font-size:13px;margin-top:5px;opacity:.75}
+.pc .pr{font:900 22px/1 Rubik;white-space:nowrap;text-align:right}
+.pc .pr small{display:block;font:700 12px Rubik;opacity:.6;margin-top:3px}
+.tg{display:inline-block;font:900 11px/1 Rubik;font-style:normal;color:#fff;background:var(--r);border:2px solid var(--ink);border-radius:99px;padding:4px 8px;margin-left:6px;vertical-align:3px;transform:rotate(-6deg);box-shadow:2px 2px 0 var(--ink)}
+</style>
+<style>
+.vid{position:relative;width:min(320px,78vw);margin:26px auto 0;border-radius:26px;overflow:hidden;background:#111;padding:0}
+.vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}
+.vid .lbl{position:absolute;left:12px;top:12px;font:800 12px Rubik;letter-spacing:.5px;text-transform:uppercase;background:var(--y);color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:5px 10px}
+</style>
+<section class="sh rv" style="margin-top:58px"><h2>3D video</h2><p class="hand">Premium tarifda</p></section>
+<div class="vid b rv"><video src="assets/works/ovoz-3d.mp4" poster="assets/works/ovoz-3d-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="OVOZ quloqchini uchun 3D mahsulot videosi namunasi"></video><span class="lbl">Namuna</span></div>
+
+<section class="sh rv" style="margin-top:58px"><h2>Narxlar</h2><p class="hand">bitta mahsulot uchun</p></section>
+<div class="pc b rv"><div class="nm"><b>Start</b><small>Bosh rasm + 6 ta infografika slayd</small></div><div class="pr">55 000<small>so'm</small></div></div>
+<div class="pc b rv" style="background:var(--m)"><div class="nm"><b>Premium <em class="tg">TOP</em></b><small>Start'dagi hammasi + 3D mahsulot videosi</small></div><div class="pr">97 000<small>so'm</small></div></div>
+
+<style>
+.ai{margin-top:44px}
+.foot{text-align:center;margin-top:34px;font-size:22px}
+</style>
+<a class="ln b ai rv" href="https://instagram.com/zelmar_ai" style="background:#fff"><img src="assets/instagram.png" alt=""><span class="t">Zelmar AI<small>asosiy kanalimiz · 39.7K obunachi</small></span><span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></a>
+<p class="foot hand">kartochkangiz sotsin!</p>
+</main>
+
+<script>
+{
+const z=document.getElementById('zoom'),zi=document.getElementById('zimg'),zx=document.getElementById('zx');
+document.querySelectorAll('.pol').forEach(p=>p.addEventListener('click',()=>{zi.src=p.dataset.src;zi.alt=p.querySelector('img').alt;z.classList.add('on');zx.focus()}));
+const close=()=>z.classList.remove('on');
+zx.addEventListener('click',close);z.addEventListener('click',e=>{if(e.target===z)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+const els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}},{threshold:.12});els.forEach(e=>io.observe(e))}else els.forEach(e=>e.classList.add('on'));
+}
+</script>
+</body>
+</html>
